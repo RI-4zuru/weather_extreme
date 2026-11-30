@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T21:16:36.163490+09:00",
-  "observedLatestAt": "2026-11-29T21:10:00+09:00",
+  "updatedAt": "2026-11-30T07:32:45.515765+09:00",
+  "observedLatestAt": "2026-11-30T07:20:00+09:00",
   "prefecture": "東京都",
   "region": "関東甲信",
   "element": "annualDaysMinTempAtOrAbove25",
@@ -391,14 +391,14 @@
         {
           "rank": 9,
           "value": 169,
-          "date": "2018年",
-          "_date_raw": "2018/01/01"
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 10,
           "value": 169,
-          "date": "2001年",
-          "_date_raw": "2001/01/01"
+          "date": "2018年",
+          "_date_raw": "2018/01/01"
         }
       ]
     },
