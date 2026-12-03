@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T16:18:10.720496+09:00",
-  "observedLatestAt": "2026-12-02T16:10:00+09:00",
+  "updatedAt": "2026-12-03T20:59:14.767567+09:00",
+  "observedLatestAt": "2026-12-03T20:50:00+09:00",
   "prefecture": "山形県",
   "region": "東北",
   "element": "monthMax12hPrecip",
@@ -1526,7 +1526,7 @@
     },
     {
       "stationName": "中津川",
-      "startDate": "2026年11月（令和8年）",
+      "startDate": "2026年12月（令和8年）",
       "ranks": [
         {
           "rank": 1,
