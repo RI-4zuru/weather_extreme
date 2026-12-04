@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T18:04:58.591806+09:00",
-  "observedLatestAt": "2026-12-04T17:50:00+09:00",
+  "updatedAt": "2026-12-05T03:18:05.864385+09:00",
+  "observedLatestAt": "2026-12-05T03:10:00+09:00",
   "prefecture": "沖縄県",
   "region": "沖縄",
   "element": "annualDaysMaxTempAtOrAbove25",
@@ -49,20 +49,20 @@
         {
           "rank": 7,
           "value": 219,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 8,
           "value": 219,
-          "date": "1987年",
-          "_date_raw": "1987/01/01"
+          "date": "2004年",
+          "_date_raw": "2004/01/01"
         },
         {
           "rank": 9,
-          "value": 218,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
+          "value": 219,
+          "date": "1987年",
+          "_date_raw": "1987/01/01"
         },
         {
           "rank": 10,
@@ -108,7 +108,7 @@
         },
         {
           "rank": 6,
-          "value": 229,
+          "value": 230,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -193,14 +193,14 @@
         {
           "rank": 9,
           "value": 224,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 10,
           "value": 224,
-          "date": "1919年",
-          "_date_raw": "1919/01/01"
+          "date": "2004年",
+          "_date_raw": "2004/01/01"
         }
       ]
     }
