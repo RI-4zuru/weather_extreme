@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T20:59:14.767567+09:00",
-  "observedLatestAt": "2026-12-03T20:50:00+09:00",
+  "updatedAt": "2026-12-04T18:04:58.591806+09:00",
+  "observedLatestAt": "2026-12-04T17:50:00+09:00",
   "prefecture": "鹿児島県",
   "region": "九州南部・奄美",
   "element": "annualDaysMaxTempAtOrAbove25",
@@ -282,7 +282,7 @@
         },
         {
           "rank": 2,
-          "value": 172,
+          "value": 173,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -439,20 +439,20 @@
         {
           "rank": 6,
           "value": 203,
-          "date": "2015年",
-          "_date_raw": "2015/01/01"
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 7,
           "value": 203,
-          "date": "1977年",
-          "_date_raw": "1977/01/01"
+          "date": "2015年",
+          "_date_raw": "2015/01/01"
         },
         {
           "rank": 8,
-          "value": 202,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
+          "value": 203,
+          "date": "1977年",
+          "_date_raw": "1977/01/01"
         },
         {
           "rank": 9,
