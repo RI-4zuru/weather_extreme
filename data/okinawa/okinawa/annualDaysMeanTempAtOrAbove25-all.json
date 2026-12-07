@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T07:38:12.981752+09:00",
-  "observedLatestAt": "2026-12-07T07:30:00+09:00",
+  "updatedAt": "2026-12-07T22:41:25.950830+09:00",
+  "observedLatestAt": "2026-12-07T22:30:00+09:00",
   "prefecture": "沖縄県",
   "region": "沖縄",
   "element": "annualDaysMeanTempAtOrAbove25",
@@ -42,7 +42,7 @@
         },
         {
           "rank": 6,
-          "value": 159,
+          "value": 160,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -103,14 +103,14 @@
         {
           "rank": 5,
           "value": 167,
-          "date": "2020年",
-          "_date_raw": "2020/01/01"
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 6,
-          "value": 166,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
+          "value": 167,
+          "date": "2020年",
+          "_date_raw": "2020/01/01"
         },
         {
           "rank": 7,
@@ -168,7 +168,7 @@
         },
         {
           "rank": 5,
-          "value": 168,
+          "value": 169,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
