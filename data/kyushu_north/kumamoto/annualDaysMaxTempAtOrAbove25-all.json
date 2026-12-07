@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T21:19:31.736493+09:00",
-  "observedLatestAt": "2026-12-06T21:10:00+09:00",
+  "updatedAt": "2026-12-07T07:38:12.981752+09:00",
+  "observedLatestAt": "2026-12-07T07:30:00+09:00",
   "prefecture": "熊本県",
   "region": "九州北部",
   "element": "annualDaysMaxTempAtOrAbove25",
@@ -78,7 +78,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 169,
+          "value": 170,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },

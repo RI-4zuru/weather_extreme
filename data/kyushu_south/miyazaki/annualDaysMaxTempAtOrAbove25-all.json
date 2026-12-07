@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T21:19:31.736493+09:00",
-  "observedLatestAt": "2026-12-06T21:10:00+09:00",
+  "updatedAt": "2026-12-07T07:38:12.981752+09:00",
+  "observedLatestAt": "2026-12-07T07:30:00+09:00",
   "prefecture": "宮崎県",
   "region": "九州南部・奄美",
   "element": "annualDaysMaxTempAtOrAbove25",
@@ -30,7 +30,7 @@
         },
         {
           "rank": 4,
-          "value": 158,
+          "value": 159,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -78,7 +78,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 169,
+          "value": 170,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -150,7 +150,7 @@
         },
         {
           "rank": 2,
-          "value": 171,
+          "value": 172,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -216,7 +216,7 @@
         },
         {
           "rank": 2,
-          "value": 164,
+          "value": 165,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
