@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T22:41:25.950830+09:00",
-  "observedLatestAt": "2026-12-07T22:30:00+09:00",
+  "updatedAt": "2026-12-08T13:45:09.598088+09:00",
+  "observedLatestAt": "2026-12-08T13:30:00+09:00",
   "prefecture": "函館",
   "region": "北海道",
   "element": "yearSunshineHigh",
@@ -510,7 +510,7 @@
         },
         {
           "rank": 7,
-          "value": 1642.5,
+          "value": 1648,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
