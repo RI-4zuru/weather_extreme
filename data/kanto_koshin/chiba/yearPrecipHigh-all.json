@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T06:44:26.811591+09:00",
-  "observedLatestAt": "2026-12-09T06:30:00+09:00",
+  "updatedAt": "2026-12-10T02:01:46.544174+09:00",
+  "observedLatestAt": "2026-12-10T01:50:00+09:00",
   "prefecture": "千葉県",
   "region": "関東甲信",
   "element": "yearPrecipHigh",
@@ -342,7 +342,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 2442.5,
+          "value": 2457,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -474,7 +474,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 2341,
+          "value": 2351,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -1002,7 +1002,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 3002.5,
+          "value": 3017,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -1068,7 +1068,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 3006,
+          "value": 3025.5,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
