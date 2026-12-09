@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T13:45:09.598088+09:00",
-  "observedLatestAt": "2026-12-08T13:30:00+09:00",
+  "updatedAt": "2026-12-09T06:44:26.811591+09:00",
+  "observedLatestAt": "2026-12-09T06:30:00+09:00",
   "prefecture": "福岡県",
   "region": "九州北部",
   "element": "monthPrecipHigh",
@@ -396,7 +396,7 @@
         },
         {
           "rank": 10,
-          "value": 115.5,
+          "value": 116.5,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         }
