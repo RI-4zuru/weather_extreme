@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T18:56:12.781820+09:00",
-  "observedLatestAt": "2026-12-10T18:40:00+09:00",
+  "updatedAt": "2026-12-11T17:00:03.101487+09:00",
+  "observedLatestAt": "2026-12-11T16:50:00+09:00",
   "prefecture": "長崎県",
   "region": "九州北部",
   "element": "monthPrecipHigh",
@@ -216,7 +216,7 @@
         },
         {
           "rank": 2,
-          "value": 230.5,
+          "value": 234,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
@@ -342,7 +342,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 223,
+          "value": 225,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
