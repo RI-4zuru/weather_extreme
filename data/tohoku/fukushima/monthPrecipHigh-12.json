@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T12:16:39.089333+09:00",
-  "observedLatestAt": "2026-12-12T12:00:00+09:00",
+  "updatedAt": "2026-12-13T03:28:02.732018+09:00",
+  "observedLatestAt": "2026-12-13T03:20:00+09:00",
   "prefecture": "福島県",
   "region": "東北",
   "element": "monthPrecipHigh",
@@ -2040,7 +2040,7 @@
         },
         {
           "rank": 9,
-          "value": 79.5,
+          "value": 82.5,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
