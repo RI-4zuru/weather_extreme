@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T17:00:03.101487+09:00",
-  "observedLatestAt": "2026-12-11T16:50:00+09:00",
+  "updatedAt": "2026-12-12T12:16:39.089333+09:00",
+  "observedLatestAt": "2026-12-12T12:00:00+09:00",
   "prefecture": "札幌",
   "region": "北海道",
   "element": "yearSunshineHigh",
@@ -702,7 +702,7 @@
         },
         {
           "rank": 10,
-          "value": 1852.5,
+          "value": 1853.1,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         }
@@ -1080,7 +1080,7 @@
         },
         {
           "rank": 9,
-          "value": 1614.9,
+          "value": 1615.4,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
