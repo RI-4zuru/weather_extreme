@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T10:16:18.370428+09:00",
-  "observedLatestAt": "2026-12-14T10:00:00+09:00",
+  "updatedAt": "2026-12-15T04:35:04.013820+09:00",
+  "observedLatestAt": "2026-12-15T04:20:00+09:00",
   "prefecture": "東京都",
   "region": "関東甲信",
   "element": "yearSunshineHigh",
@@ -528,15 +528,15 @@
         },
         {
           "rank": 7,
-          "value": 2191.3,
-          "date": "1983年",
-          "_date_raw": "1983/01/01"
+          "value": 2193.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 8,
-          "value": 2186.3,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
+          "value": 2191.3,
+          "date": "1983年",
+          "_date_raw": "1983/01/01"
         },
         {
           "rank": 9,

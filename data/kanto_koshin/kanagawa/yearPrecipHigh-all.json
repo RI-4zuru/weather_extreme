@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T10:16:18.370428+09:00",
-  "observedLatestAt": "2026-12-14T10:00:00+09:00",
+  "updatedAt": "2026-12-15T04:35:04.013820+09:00",
+  "observedLatestAt": "2026-12-15T04:20:00+09:00",
   "prefecture": "神奈川県",
   "region": "関東甲信",
   "element": "yearPrecipHigh",
@@ -366,15 +366,15 @@
         },
         {
           "rank": 5,
-          "value": 2306.6,
-          "date": "1920年",
-          "_date_raw": "1920/01/01"
+          "value": 2309.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 6,
-          "value": 2289.5,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
+          "value": 2306.6,
+          "date": "1920年",
+          "_date_raw": "1920/01/01"
         },
         {
           "rank": 7,
