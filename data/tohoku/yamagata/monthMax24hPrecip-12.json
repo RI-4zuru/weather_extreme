@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T19:17:05.530181+09:00",
-  "observedLatestAt": "2026-12-17T19:10:00+09:00",
+  "updatedAt": "2026-12-18T05:09:32.887523+09:00",
+  "observedLatestAt": "2026-12-18T05:00:00+09:00",
   "prefecture": "山形県",
   "region": "東北",
   "element": "monthMax24hPrecip",
@@ -927,18 +927,6 @@
           "value": 53,
           "date": "2021年12月30日（令和3年）",
           "_date_raw": "2021/12/30"
-        }
-      ]
-    },
-    {
-      "stationName": "上田沢",
-      "startDate": "2026年12月（令和8年）",
-      "ranks": [
-        {
-          "rank": 1,
-          "value": 35.5,
-          "date": "2026年12月4日（令和8年）",
-          "_date_raw": "2026/12/04"
         }
       ]
     },

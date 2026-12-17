@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T19:17:05.530181+09:00",
-  "observedLatestAt": "2026-12-17T19:10:00+09:00",
+  "updatedAt": "2026-12-18T05:09:32.887523+09:00",
+  "observedLatestAt": "2026-12-18T05:00:00+09:00",
   "prefecture": "愛媛県",
   "region": "四国",
   "element": "monthPrecipHigh",
@@ -1272,7 +1272,7 @@
         },
         {
           "rank": 2,
-          "value": 158.5,
+          "value": 164,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },

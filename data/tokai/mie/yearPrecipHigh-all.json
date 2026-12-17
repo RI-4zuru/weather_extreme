@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T19:17:05.530181+09:00",
-  "observedLatestAt": "2026-12-17T19:10:00+09:00",
+  "updatedAt": "2026-12-18T05:09:32.887523+09:00",
+  "observedLatestAt": "2026-12-18T05:00:00+09:00",
   "prefecture": "三重県",
   "region": "東海",
   "element": "yearPrecipHigh",
@@ -162,15 +162,15 @@
         },
         {
           "rank": 4,
-          "value": 2217.5,
-          "date": "1993年",
-          "_date_raw": "1993/01/01"
+          "value": 2218,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 5,
-          "value": 2206,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
+          "value": 2217.5,
+          "date": "1993年",
+          "_date_raw": "1993/01/01"
         },
         {
           "rank": 6,
