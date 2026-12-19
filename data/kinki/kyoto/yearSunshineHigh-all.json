@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T18:37:57.393681+09:00",
-  "observedLatestAt": "2026-12-19T18:30:00+09:00",
+  "updatedAt": "2026-12-20T00:18:18.888068+09:00",
+  "observedLatestAt": "2026-12-20T00:10:00+09:00",
   "prefecture": "京都府",
   "region": "近畿",
   "element": "yearSunshineHigh",
@@ -138,9 +138,9 @@
         },
         {
           "rank": 10,
-          "value": 1721.4,
-          "date": "1967年",
-          "_date_raw": "1967/01/01"
+          "value": 1721.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         }
       ]
     },

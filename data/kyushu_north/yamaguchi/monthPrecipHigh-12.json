@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T18:37:57.393681+09:00",
-  "observedLatestAt": "2026-12-19T18:30:00+09:00",
+  "updatedAt": "2026-12-20T00:18:18.888068+09:00",
+  "observedLatestAt": "2026-12-20T00:10:00+09:00",
   "prefecture": "山口県",
   "region": "九州北部",
   "element": "monthPrecipHigh",
@@ -78,7 +78,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 221,
+          "value": 223,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
