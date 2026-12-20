@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T18:39:13.680080+09:00",
-  "observedLatestAt": "2026-12-20T18:30:00+09:00",
+  "updatedAt": "2026-12-21T04:47:49.468088+09:00",
+  "observedLatestAt": "2026-12-21T04:40:00+09:00",
   "prefecture": "大分県",
   "region": "九州北部",
   "element": "monthPrecipHigh",
@@ -408,7 +408,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 279,
+          "value": 291,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
@@ -612,7 +612,7 @@
         },
         {
           "rank": 2,
-          "value": 207,
+          "value": 220.5,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
