@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T19:25:54.158351+09:00",
-  "observedLatestAt": "2026-12-23T19:10:00+09:00",
+  "updatedAt": "2026-12-24T06:06:49.802690+09:00",
+  "observedLatestAt": "2026-12-24T05:50:00+09:00",
   "prefecture": "岡山県",
   "region": "中国",
   "element": "yearPrecipHigh",
@@ -1320,7 +1320,7 @@
         },
         {
           "rank": 10,
-          "value": 1469,
+          "value": 1470,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         }
