@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T19:44:13.109130+09:00",
-  "observedLatestAt": "2026-12-24T19:30:00+09:00",
+  "updatedAt": "2026-12-25T06:05:49.847481+09:00",
+  "observedLatestAt": "2026-12-25T05:50:00+09:00",
   "prefecture": "青森県",
   "region": "東北",
   "element": "yearSunshineHigh",
@@ -534,7 +534,7 @@
         },
         {
           "rank": 6,
-          "value": 1661,
+          "value": 1661.1,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
