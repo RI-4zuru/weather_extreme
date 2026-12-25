@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T19:54:41.210127+09:00",
-  "observedLatestAt": "2026-12-25T19:40:00+09:00",
+  "updatedAt": "2026-12-26T05:52:43.046514+09:00",
+  "observedLatestAt": "2026-12-26T05:40:00+09:00",
   "prefecture": "長野県",
   "region": "関東甲信",
   "element": "yearPrecipHigh",
@@ -2742,21 +2742,21 @@
         },
         {
           "rank": 8,
+          "value": 2144.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 9,
           "value": 2142.4,
           "date": "1959年",
           "_date_raw": "1959/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 2130.4,
           "date": "1911年",
           "_date_raw": "1911/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 2121.6,
-          "date": "1953年",
-          "_date_raw": "1953/01/01"
         }
       ]
     },

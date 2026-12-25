@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T19:54:41.210127+09:00",
-  "observedLatestAt": "2026-12-25T19:40:00+09:00",
+  "updatedAt": "2026-12-26T05:52:43.046514+09:00",
+  "observedLatestAt": "2026-12-26T05:40:00+09:00",
   "prefecture": "兵庫県",
   "region": "近畿",
   "element": "monthPrecipHigh",
@@ -1002,7 +1002,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 105.5,
+          "value": 119,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
@@ -1464,7 +1464,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 112,
+          "value": 125.5,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T19:54:41.210127+09:00",
-  "observedLatestAt": "2026-12-25T19:40:00+09:00",
+  "updatedAt": "2026-12-26T05:52:43.046514+09:00",
+  "observedLatestAt": "2026-12-26T05:40:00+09:00",
   "prefecture": "岩手県",
   "region": "東北",
   "element": "yearAvgTempHigh",
@@ -1020,45 +1020,45 @@
         },
         {
           "rank": 4,
+          "value": 11.8,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 11.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 11.4,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 11.4,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 11.3,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 11.3,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 11.2,
           "date": "2022年",
           "_date_raw": "2022/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 11.2,
-          "date": "2016年",
-          "_date_raw": "2016/01/01"
         }
       ]
     },
@@ -1152,45 +1152,45 @@
         },
         {
           "rank": 4,
+          "value": 11.9,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 11.8,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 11.7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 11.6,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 11.5,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 11.5,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 11.5,
           "date": "2015年",
           "_date_raw": "2015/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 11.5,
-          "date": "1890年",
-          "_date_raw": "1890/01/01"
         }
       ]
     },
@@ -1992,45 +1992,45 @@
         },
         {
           "rank": 4,
+          "value": 12.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 12.5,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 12.5,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 12.5,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 12.4,
           "date": "2018年",
           "_date_raw": "2018/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 12.4,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 12.3,
           "date": "2019年",
           "_date_raw": "2019/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 12.3,
-          "date": "2016年",
-          "_date_raw": "2016/01/01"
         }
       ]
     },

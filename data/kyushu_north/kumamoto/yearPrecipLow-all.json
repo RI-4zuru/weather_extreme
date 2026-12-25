@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T19:54:41.210127+09:00",
-  "observedLatestAt": "2026-12-25T19:40:00+09:00",
+  "updatedAt": "2026-12-26T05:52:43.046514+09:00",
+  "observedLatestAt": "2026-12-26T05:40:00+09:00",
   "prefecture": "熊本県",
   "region": "九州北部",
   "element": "yearPrecipLow",
@@ -1650,9 +1650,9 @@
         },
         {
           "rank": 10,
-          "value": 1658.3,
-          "date": "1961年",
-          "_date_raw": "1961/01/01"
+          "value": 1632,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         }
       ]
     }

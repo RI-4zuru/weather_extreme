@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T19:54:41.210127+09:00",
-  "observedLatestAt": "2026-12-25T19:40:00+09:00",
+  "updatedAt": "2026-12-26T05:52:43.046514+09:00",
+  "observedLatestAt": "2026-12-26T05:40:00+09:00",
   "prefecture": "稚内",
   "region": "北海道",
   "element": "yearPrecipLow",
@@ -108,33 +108,33 @@
         },
         {
           "rank": 6,
+          "value": 850,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 7,
           "value": 876,
           "date": "1988年",
           "_date_raw": "1988/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 881,
           "date": "1979年",
           "_date_raw": "1979/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 887.5,
           "date": "1984年",
           "_date_raw": "1984/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 905.5,
           "date": "2007年",
           "_date_raw": "2007/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 936,
-          "date": "1945年",
-          "_date_raw": "1945/01/01"
         }
       ]
     },
