@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T19:30:18.894597+09:00",
-  "observedLatestAt": "2026-12-26T19:20:00+09:00",
+  "updatedAt": "2026-12-27T04:46:53.521858+09:00",
+  "observedLatestAt": "2026-12-27T04:30:00+09:00",
   "prefecture": "富山県",
   "region": "北陸",
   "element": "monthAvgTempHigh",
@@ -210,7 +210,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 10.1,
+          "value": 9.8,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
@@ -276,7 +276,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 9.8,
+          "value": 9.5,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },

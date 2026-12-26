@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T19:30:18.894597+09:00",
-  "observedLatestAt": "2026-12-26T19:20:00+09:00",
+  "updatedAt": "2026-12-27T04:46:53.521858+09:00",
+  "observedLatestAt": "2026-12-27T04:30:00+09:00",
   "prefecture": "宮城県",
   "region": "東北",
   "element": "yearAvgTempHigh",
@@ -888,7 +888,7 @@
         },
         {
           "rank": 4,
-          "value": 13.9,
+          "value": 13.8,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
