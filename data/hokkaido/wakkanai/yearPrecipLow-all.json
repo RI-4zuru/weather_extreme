@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T19:37:20.343765+09:00",
-  "observedLatestAt": "2026-12-27T19:30:00+09:00",
+  "updatedAt": "2026-12-28T05:12:51.654885+09:00",
+  "observedLatestAt": "2026-12-28T05:00:00+09:00",
   "prefecture": "稚内",
   "region": "北海道",
   "element": "yearPrecipLow",
@@ -108,7 +108,7 @@
         },
         {
           "rank": 6,
-          "value": 853,
+          "value": 856,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },

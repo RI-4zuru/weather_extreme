@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T19:37:20.343765+09:00",
-  "observedLatestAt": "2026-12-27T19:30:00+09:00",
+  "updatedAt": "2026-12-28T05:12:51.654885+09:00",
+  "observedLatestAt": "2026-12-28T05:00:00+09:00",
   "prefecture": "熊本県",
   "region": "九州北部",
   "element": "monthAvgTempHigh",
@@ -342,7 +342,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 13.1,
+          "value": 12.7,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
@@ -936,7 +936,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 11.8,
+          "value": 11.5,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
@@ -1068,7 +1068,7 @@
       "ranks": [
         {
           "rank": 1,
-          "value": 15,
+          "value": 14.6,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },
