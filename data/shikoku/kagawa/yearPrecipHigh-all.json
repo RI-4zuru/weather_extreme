@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T21:11:17.128497+09:00",
-  "observedLatestAt": "2026-12-28T21:00:00+09:00",
+  "updatedAt": "2026-12-29T09:33:55.197319+09:00",
+  "observedLatestAt": "2026-12-29T09:20:00+09:00",
   "prefecture": "香川県",
   "region": "四国",
   "element": "yearPrecipHigh",
@@ -174,7 +174,7 @@
         },
         {
           "rank": 6,
-          "value": 1547.5,
+          "value": 1550,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },

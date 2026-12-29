@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T21:11:17.128497+09:00",
-  "observedLatestAt": "2026-12-28T21:00:00+09:00",
+  "updatedAt": "2026-12-29T09:33:55.197319+09:00",
+  "observedLatestAt": "2026-12-29T09:20:00+09:00",
   "prefecture": "札幌",
   "region": "北海道",
   "element": "monthMax24hSnow",
@@ -420,7 +420,7 @@
         },
         {
           "rank": 3,
-          "value": 24,
+          "value": 23,
           "date": "2026年12月26日（令和8年）",
           "_date_raw": "2026/12/26"
         },
