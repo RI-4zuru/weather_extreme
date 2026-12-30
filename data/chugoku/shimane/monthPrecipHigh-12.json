@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T20:21:14.103074+09:00",
-  "observedLatestAt": "2026-12-29T20:10:00+09:00",
+  "updatedAt": "2026-12-30T07:13:41.949249+09:00",
+  "observedLatestAt": "2026-12-30T07:00:00+09:00",
   "prefecture": "島根県",
   "region": "中国",
   "element": "monthPrecipHigh",
@@ -360,7 +360,7 @@
         },
         {
           "rank": 4,
-          "value": 249.5,
+          "value": 250.5,
           "date": "2026年12月（令和8年）",
           "_date_raw": "2026/12/01"
         },

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T20:21:14.103074+09:00",
-  "observedLatestAt": "2026-12-29T20:10:00+09:00",
+  "updatedAt": "2026-12-30T07:13:41.949249+09:00",
+  "observedLatestAt": "2026-12-30T07:00:00+09:00",
   "prefecture": "兵庫県",
   "region": "近畿",
   "element": "yearAvgTempHigh",
@@ -1201,14 +1201,14 @@
         {
           "rank": 1,
           "value": 17.4,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
+          "date": "2024年",
+          "_date_raw": "2024/01/01"
         },
         {
           "rank": 2,
-          "value": 17.4,
-          "date": "2024年",
-          "_date_raw": "2024/01/01"
+          "value": 17.3,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 3,

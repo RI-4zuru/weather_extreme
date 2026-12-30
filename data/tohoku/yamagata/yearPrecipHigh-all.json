@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T20:21:14.103074+09:00",
-  "observedLatestAt": "2026-12-29T20:10:00+09:00",
+  "updatedAt": "2026-12-30T07:13:41.949249+09:00",
+  "observedLatestAt": "2026-12-30T07:00:00+09:00",
   "prefecture": "山形県",
   "region": "東北",
   "element": "yearPrecipHigh",
@@ -132,7 +132,7 @@
         },
         {
           "rank": 10,
-          "value": 2253.5,
+          "value": 2262.5,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         }
@@ -516,7 +516,7 @@
         },
         {
           "rank": 9,
-          "value": 2281,
+          "value": 2285.5,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },

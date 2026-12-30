@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T20:21:14.103074+09:00",
-  "observedLatestAt": "2026-12-29T20:10:00+09:00",
+  "updatedAt": "2026-12-30T07:13:41.949249+09:00",
+  "observedLatestAt": "2026-12-30T07:00:00+09:00",
   "prefecture": "新潟県",
   "region": "北陸",
   "element": "yearPrecipHigh",
@@ -372,21 +372,21 @@
         },
         {
           "rank": 6,
+          "value": 1909.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 7,
           "value": 1897.5,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 1893.5,
           "date": "1998年",
           "_date_raw": "1998/01/01"
-        },
-        {
-          "rank": 8,
-          "value": 1881,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
         },
         {
           "rank": 9,
