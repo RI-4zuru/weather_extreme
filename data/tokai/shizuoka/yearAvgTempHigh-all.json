@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T20:03:17.047208+09:00",
-  "observedLatestAt": "2026-12-30T19:50:00+09:00",
+  "updatedAt": "2026-12-31T06:44:20.933177+09:00",
+  "observedLatestAt": "2026-12-31T06:30:00+09:00",
   "prefecture": "静岡県",
   "region": "東海",
   "element": "yearAvgTempHigh",
@@ -492,7 +492,7 @@
         },
         {
           "rank": 4,
-          "value": 17.2,
+          "value": 17.1,
           "date": "2026年",
           "_date_raw": "2026/01/01"
         },
@@ -1015,20 +1015,20 @@
         {
           "rank": 3,
           "value": 17.7,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
-        },
-        {
-          "rank": 4,
-          "value": 17.7,
           "date": "2025年",
           "_date_raw": "2025/01/01"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "value": 17.7,
           "date": "2019年",
           "_date_raw": "2019/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 17.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 6,

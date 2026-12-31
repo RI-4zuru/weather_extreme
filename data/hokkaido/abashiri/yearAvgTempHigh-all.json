@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T20:03:17.047208+09:00",
-  "observedLatestAt": "2026-12-30T19:50:00+09:00",
+  "updatedAt": "2026-12-31T06:44:20.933177+09:00",
+  "observedLatestAt": "2026-12-31T06:30:00+09:00",
   "prefecture": "網走",
   "region": "北海道",
   "element": "yearAvgTempHigh",
@@ -25,20 +25,20 @@
         {
           "rank": 3,
           "value": 7.1,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
-        },
-        {
-          "rank": 4,
-          "value": 7.1,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "value": 7.1,
           "date": "1990年",
           "_date_raw": "1990/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 6,
@@ -691,20 +691,20 @@
         {
           "rank": 4,
           "value": 7.9,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
-        },
-        {
-          "rank": 5,
-          "value": 7.9,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "value": 7.9,
           "date": "1990年",
           "_date_raw": "1990/01/01"
+        },
+        {
+          "rank": 6,
+          "value": 7.8,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 7,
