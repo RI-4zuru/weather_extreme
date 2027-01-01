@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "香川県",
   "region": "四国",
   "element": "monthMax12hSnow",
@@ -8,7 +8,7 @@
   "rows": [
     {
       "stationName": "高松",
-      "startDate": "2017年1月31日（平成29年）",
+      "startDate": "2018年1月31日（平成30年）",
       "ranks": [
         {
           "rank": 1,
@@ -63,12 +63,6 @@
           "value": 0,
           "date": "2018年1月31日（平成30年）",
           "_date_raw": "2018/01/31"
-        },
-        {
-          "rank": 10,
-          "value": 0,
-          "date": "2017年1月31日（平成29年）",
-          "_date_raw": "2017/01/31"
         }
       ]
     }

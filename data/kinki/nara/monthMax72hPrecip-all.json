@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "奈良県",
   "region": "近畿",
   "element": "monthMax72hPrecip",
@@ -8,7 +8,7 @@
   "rows": [
     {
       "stationName": "奈良",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2020年10月10日（令和2年）",
       "ranks": [
         {
           "rank": 1,
@@ -74,7 +74,7 @@
     },
     {
       "stationName": "針",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1995年7月6日（平成7年）",
       "ranks": [
         {
           "rank": 1,
@@ -140,7 +140,7 @@
     },
     {
       "stationName": "田原本",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2013年9月18日（平成25年）",
       "ranks": [
         {
           "rank": 1,
@@ -206,7 +206,7 @@
     },
     {
       "stationName": "曽爾",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1983年8月18日（昭和58年）",
       "ranks": [
         {
           "rank": 1,
@@ -272,7 +272,7 @@
     },
     {
       "stationName": "葛城",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2020年10月10日（令和2年）",
       "ranks": [
         {
           "rank": 1,
@@ -338,7 +338,7 @@
     },
     {
       "stationName": "大宇陀",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1997年7月29日（平成9年）",
       "ranks": [
         {
           "rank": 1,
@@ -470,7 +470,7 @@
     },
     {
       "stationName": "吉野",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2019年10月14日（令和元年）",
       "ranks": [
         {
           "rank": 1,
@@ -536,7 +536,7 @@
     },
     {
       "stationName": "天川",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2019年10月14日（令和元年）",
       "ranks": [
         {
           "rank": 1,
@@ -602,7 +602,7 @@
     },
     {
       "stationName": "上北山",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1982年8月3日（昭和57年）",
       "ranks": [
         {
           "rank": 1,
@@ -734,7 +734,7 @@
     },
     {
       "stationName": "下北山",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2015年8月27日（平成27年）",
       "ranks": [
         {
           "rank": 1,
@@ -800,7 +800,7 @@
     },
     {
       "stationName": "葛川",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2026年10月26日（令和8年）",
       "ranks": [
         {
           "rank": 1,

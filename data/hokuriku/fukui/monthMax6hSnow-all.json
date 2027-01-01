@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "福井県",
   "region": "北陸",
   "element": "monthMax6hSnow",
@@ -8,7 +8,7 @@
   "rows": [
     {
       "stationName": "福井",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2004年3月7日（平成16年）",
       "ranks": [
         {
           "rank": 1,
@@ -338,7 +338,7 @@
     },
     {
       "stationName": "敦賀",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1999年12月21日（平成11年）",
       "ranks": [
         {
           "rank": 1,

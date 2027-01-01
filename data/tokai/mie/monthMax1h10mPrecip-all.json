@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "三重県",
   "region": "東海",
   "element": "monthMax1h10mPrecip",
@@ -8,7 +8,7 @@
   "rows": [
     {
       "stationName": "北勢",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2019年9月4日（令和元年）",
       "ranks": [
         {
           "rank": 1,
@@ -74,7 +74,7 @@
     },
     {
       "stationName": "桑名",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2012年9月30日（平成24年）",
       "ranks": [
         {
           "rank": 1,
@@ -140,7 +140,7 @@
     },
     {
       "stationName": "四日市",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2015年8月17日（平成27年）",
       "ranks": [
         {
           "rank": 1,
@@ -206,7 +206,7 @@
     },
     {
       "stationName": "亀山",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1993年9月9日（平成5年）",
       "ranks": [
         {
           "rank": 1,
@@ -272,7 +272,7 @@
     },
     {
       "stationName": "上野",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2012年7月6日（平成24年）",
       "ranks": [
         {
           "rank": 1,
@@ -338,7 +338,7 @@
     },
     {
       "stationName": "笠取山",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2014年7月5日（平成26年）",
       "ranks": [
         {
           "rank": 1,
@@ -404,7 +404,7 @@
     },
     {
       "stationName": "津",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2016年8月25日（平成28年）",
       "ranks": [
         {
           "rank": 1,
@@ -470,7 +470,7 @@
     },
     {
       "stationName": "名張",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2022年9月9日（令和4年）",
       "ranks": [
         {
           "rank": 1,
@@ -536,7 +536,7 @@
     },
     {
       "stationName": "白山",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2022年8月25日（令和4年）",
       "ranks": [
         {
           "rank": 1,
@@ -602,7 +602,7 @@
     },
     {
       "stationName": "小俣",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1976年11月14日（昭和51年）",
       "ranks": [
         {
           "rank": 1,
@@ -668,7 +668,7 @@
     },
     {
       "stationName": "粥見",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2017年8月7日（平成29年）",
       "ranks": [
         {
           "rank": 1,
@@ -800,7 +800,7 @@
     },
     {
       "stationName": "藤坂峠",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2002年9月28日（平成14年）",
       "ranks": [
         {
           "rank": 1,
@@ -866,7 +866,7 @@
     },
     {
       "stationName": "南伊勢",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1998年5月29日（平成10年）",
       "ranks": [
         {
           "rank": 1,
@@ -932,7 +932,7 @@
     },
     {
       "stationName": "阿児",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2015年9月9日（平成27年）",
       "ranks": [
         {
           "rank": 1,
@@ -998,7 +998,7 @@
     },
     {
       "stationName": "宮川",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2023年8月15日（令和5年）",
       "ranks": [
         {
           "rank": 1,
@@ -1064,7 +1064,7 @@
     },
     {
       "stationName": "紀伊長島",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2024年9月10日（令和6年）",
       "ranks": [
         {
           "rank": 1,
@@ -1130,7 +1130,7 @@
     },
     {
       "stationName": "尾鷲",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2004年9月11日（平成16年）",
       "ranks": [
         {
           "rank": 1,
@@ -1262,7 +1262,7 @@
     },
     {
       "stationName": "御浜",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1999年9月23日（平成11年）",
       "ranks": [
         {
           "rank": 1,

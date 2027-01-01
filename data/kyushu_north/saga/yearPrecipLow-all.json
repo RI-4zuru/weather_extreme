@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "佐賀県",
   "region": "九州北部",
   "element": "yearPrecipLow",
@@ -96,45 +96,45 @@
         },
         {
           "rank": 4,
+          "value": 2333.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 2435,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 2436,
           "date": "2018年",
           "_date_raw": "2018/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 2464.5,
           "date": "2014年",
           "_date_raw": "2014/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 2494.5,
           "date": "2013年",
           "_date_raw": "2013/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 2563,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 2574.5,
           "date": "2015年",
           "_date_raw": "2015/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 2630.5,
-          "date": "2023年",
-          "_date_raw": "2023/01/01"
         }
       ]
     },

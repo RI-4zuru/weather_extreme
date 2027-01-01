@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "奈良県",
   "region": "近畿",
   "element": "yearSunshineLow",
@@ -78,24 +78,30 @@
       "ranks": [
         {
           "rank": 1,
+          "value": 1740.2,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 2,
           "value": 1821,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 1882.2,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 1975.7,
           "date": "2025年",
           "_date_raw": "2025/01/01"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 1982.5,
           "date": "2023年",
           "_date_raw": "2023/01/01"
@@ -108,24 +114,30 @@
       "ranks": [
         {
           "rank": 1,
+          "value": 1764.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 2,
           "value": 1815.9,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 1858.8,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 1952.9,
           "date": "2025年",
           "_date_raw": "2025/01/01"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 1983.6,
           "date": "2023年",
           "_date_raw": "2023/01/01"
@@ -138,24 +150,30 @@
       "ranks": [
         {
           "rank": 1,
+          "value": 1832.7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 2,
           "value": 1868.1,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 1934.5,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 2000.4,
           "date": "2025年",
           "_date_raw": "2025/01/01"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 2008,
           "date": "2023年",
           "_date_raw": "2023/01/01"
@@ -168,24 +186,30 @@
       "ranks": [
         {
           "rank": 1,
+          "value": 1771.8,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 2,
           "value": 1800.2,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 1856.8,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 1929.7,
           "date": "2023年",
           "_date_raw": "2023/01/01"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 1944.7,
           "date": "2025年",
           "_date_raw": "2025/01/01"
@@ -198,24 +222,30 @@
       "ranks": [
         {
           "rank": 1,
+          "value": 1798.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 2,
           "value": 1843.1,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 1896.7,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 1903.6,
           "date": "2023年",
           "_date_raw": "2023/01/01"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 1953.4,
           "date": "2025年",
           "_date_raw": "2025/01/01"

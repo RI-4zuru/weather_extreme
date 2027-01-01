@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "稚内",
   "region": "北海道",
   "element": "monthMax6hSnow",
@@ -8,7 +8,7 @@
   "rows": [
     {
       "stationName": "稚内",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2002年12月29日（平成14年）",
       "ranks": [
         {
           "rank": 1,
@@ -140,7 +140,7 @@
     },
     {
       "stationName": "浜鬼志別",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "1995年2月18日（平成7年）",
       "ranks": [
         {
           "rank": 1,
@@ -206,7 +206,7 @@
     },
     {
       "stationName": "沼川",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2015年2月27日（平成27年）",
       "ranks": [
         {
           "rank": 1,
@@ -404,7 +404,7 @@
     },
     {
       "stationName": "北見枝幸",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2020年12月20日（令和2年）",
       "ranks": [
         {
           "rank": 1,

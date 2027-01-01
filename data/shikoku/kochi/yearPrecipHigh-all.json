@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "高知県",
   "region": "四国",
   "element": "yearPrecipHigh",
@@ -1254,9 +1254,9 @@
         },
         {
           "rank": 10,
-          "value": 3065.5,
-          "date": "1990年",
-          "_date_raw": "1990/01/01"
+          "value": 3071.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         }
       ]
     },

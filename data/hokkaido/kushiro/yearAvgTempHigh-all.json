@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "釧路",
   "region": "北海道",
   "element": "yearAvgTempHigh",
@@ -31,44 +31,44 @@
         {
           "rank": 4,
           "value": 7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 7,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.8,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.6,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.4,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.4,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.3,
           "date": "2018年",
           "_date_raw": "2018/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.2,
-          "date": "2007年",
-          "_date_raw": "2007/01/01"
         }
       ]
     },
@@ -97,44 +97,44 @@
         {
           "rank": 4,
           "value": 7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 7,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 7,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.8,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.8,
           "date": "2004年",
           "_date_raw": "2004/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.7,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.6,
           "date": "2021年",
           "_date_raw": "2021/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.5,
-          "date": "2020年",
-          "_date_raw": "2020/01/01"
         }
       ]
     },
@@ -169,38 +169,38 @@
         {
           "rank": 5,
           "value": 6.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 6,
+          "value": 6.5,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.3,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.2,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.2,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6,
           "date": "2019年",
           "_date_raw": "2019/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 5.9,
-          "date": "2018年",
-          "_date_raw": "2018/01/01"
         }
       ]
     },
@@ -229,44 +229,44 @@
         {
           "rank": 4,
           "value": 6.8,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 6.8,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.7,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.6,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.6,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.5,
           "date": "2020年",
           "_date_raw": "2020/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.3,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -294,45 +294,45 @@
         },
         {
           "rank": 4,
+          "value": 6.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 6.4,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.3,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.3,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.2,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.1,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.1,
           "date": "2004年",
           "_date_raw": "2004/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 5.9,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -361,44 +361,44 @@
         {
           "rank": 4,
           "value": 6.8,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 6.8,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.6,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.5,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.3,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.3,
           "date": "2010年",
           "_date_raw": "2010/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.2,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
         }
       ]
     },
@@ -499,38 +499,38 @@
         {
           "rank": 5,
           "value": 7.4,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 6,
+          "value": 7.4,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7.3,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7.3,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7.3,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 7.2,
           "date": "1990年",
           "_date_raw": "1990/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 7.1,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -558,45 +558,45 @@
         },
         {
           "rank": 4,
+          "value": 6.9,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 6.7,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.6,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.5,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.4,
           "date": "2004年",
           "_date_raw": "2004/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.3,
           "date": "2010年",
           "_date_raw": "2010/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.2,
-          "date": "2020年",
-          "_date_raw": "2020/01/01"
         }
       ]
     },
@@ -619,50 +619,50 @@
         {
           "rank": 3,
           "value": 6.1,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 4,
+          "value": 6.1,
           "date": "2024年",
           "_date_raw": "2024/01/01"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 5.9,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 5.8,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 5.6,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 5.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 5.5,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 5.3,
           "date": "2020年",
           "_date_raw": "2020/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 5.3,
-          "date": "1995年",
-          "_date_raw": "1995/01/01"
         }
       ]
     },
@@ -690,45 +690,45 @@
         },
         {
           "rank": 4,
+          "value": 6.4,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 6.3,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.2,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 5.9,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 5.8,
           "date": "2020年",
           "_date_raw": "2020/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 5.8,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
         }
       ]
     },
@@ -757,44 +757,44 @@
         {
           "rank": 4,
           "value": 5.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 5.6,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 5.3,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 5.2,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 5.2,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 5.2,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 5.1,
           "date": "2020年",
           "_date_raw": "2020/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 4.9,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
         }
       ]
     },
@@ -822,45 +822,45 @@
         },
         {
           "rank": 4,
+          "value": 6.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 6.4,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.4,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.2,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.1,
           "date": "1989年",
           "_date_raw": "1989/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6,
           "date": "2010年",
           "_date_raw": "2010/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
         }
       ]
     },
@@ -888,45 +888,45 @@
         },
         {
           "rank": 4,
+          "value": 7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 6.9,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.8,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.6,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.6,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.6,
           "date": "1990年",
           "_date_raw": "1990/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.5,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
         }
       ]
     },
@@ -973,26 +973,26 @@
         {
           "rank": 7,
           "value": 6.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 8,
+          "value": 6.6,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.6,
           "date": "2010年",
           "_date_raw": "2010/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.3,
-          "date": "2018年",
-          "_date_raw": "2018/01/01"
         }
       ]
     },
@@ -1021,44 +1021,44 @@
         {
           "rank": 4,
           "value": 7.1,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 7.1,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.9,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.7,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.7,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.6,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.4,
           "date": "2018年",
           "_date_raw": "2018/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.3,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -1087,44 +1087,44 @@
         {
           "rank": 4,
           "value": 7.2,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 7.2,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 7.2,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.9,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.6,
           "date": "2018年",
           "_date_raw": "2018/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.6,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
         }
       ]
     },
@@ -1153,44 +1153,44 @@
         {
           "rank": 4,
           "value": 7.2,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 7.2,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.8,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.8,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.8,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.7,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.6,
           "date": "2010年",
           "_date_raw": "2010/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.5,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -1219,44 +1219,44 @@
         {
           "rank": 4,
           "value": 7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 7,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.7,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.6,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.3,
           "date": "1991年",
           "_date_raw": "1991/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.3,
-          "date": "1989年",
-          "_date_raw": "1989/01/01"
         }
       ]
     },
@@ -1285,14 +1285,14 @@
         {
           "rank": 4,
           "value": 7.9,
-          "date": "2026年",
-          "_date_raw": "2026/01/01"
+          "date": "2022年",
+          "_date_raw": "2022/01/01"
         },
         {
           "rank": 5,
-          "value": 7.9,
-          "date": "2022年",
-          "_date_raw": "2022/01/01"
+          "value": 7.8,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 6,
@@ -1351,44 +1351,44 @@
         {
           "rank": 4,
           "value": 6.9,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 6.9,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.8,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.8,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.8,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.7,
           "date": "2020年",
           "_date_raw": "2020/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.5,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -1446,15 +1446,15 @@
         },
         {
           "rank": 9,
-          "value": 5.6,
-          "date": "2020年",
-          "_date_raw": "2020/01/01"
+          "value": 5.7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
         },
         {
           "rank": 10,
           "value": 5.6,
-          "date": "1989年",
-          "_date_raw": "1989/01/01"
+          "date": "2020年",
+          "_date_raw": "2020/01/01"
         }
       ]
     },
@@ -1488,39 +1488,39 @@
         },
         {
           "rank": 5,
+          "value": 5.1,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 6,
           "value": 5,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 4.9,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 4.9,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 4.8,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 4.8,
           "date": "1990年",
           "_date_raw": "1990/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 4.5,
-          "date": "2018年",
-          "_date_raw": "2018/01/01"
         }
       ]
     },
@@ -1549,44 +1549,44 @@
         {
           "rank": 4,
           "value": 6.7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 6.7,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.7,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.6,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.6,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.5,
           "date": "2021年",
           "_date_raw": "2021/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.3,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
         }
       ]
     },
@@ -1633,26 +1633,26 @@
         {
           "rank": 7,
           "value": 7.2,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 8,
+          "value": 7.2,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7.2,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 7.1,
           "date": "2010年",
           "_date_raw": "2010/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.8,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -1687,38 +1687,38 @@
         {
           "rank": 5,
           "value": 7.2,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 6,
+          "value": 7.2,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7.1,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7.1,
           "date": "1989年",
           "_date_raw": "1989/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 7,
           "date": "2020年",
           "_date_raw": "2020/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 7,
-          "date": "2010年",
-          "_date_raw": "2010/01/01"
         }
       ]
     },
@@ -1740,51 +1740,51 @@
         },
         {
           "rank": 3,
+          "value": 8.1,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 4,
           "value": 7.9,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 7.9,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 7.9,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7.7,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7.7,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7.6,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 7.5,
           "date": "2019年",
           "_date_raw": "2019/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 7.5,
-          "date": "2004年",
-          "_date_raw": "2004/01/01"
         }
       ]
     },
@@ -1813,44 +1813,44 @@
         {
           "rank": 4,
           "value": 7.8,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 7.8,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 7.7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7.6,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7.4,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7.4,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 7.4,
           "date": "1990年",
           "_date_raw": "1990/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 7.2,
-          "date": "2010年",
-          "_date_raw": "2010/01/01"
         }
       ]
     },
@@ -1878,45 +1878,45 @@
         },
         {
           "rank": 4,
+          "value": 7.4,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 7.2,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 7.2,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7.2,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7.1,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 7,
           "date": "2010年",
           "_date_raw": "2010/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.8,
-          "date": "2018年",
-          "_date_raw": "2018/01/01"
         }
       ]
     },
@@ -1938,51 +1938,51 @@
         },
         {
           "rank": 3,
+          "value": 7.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 4,
           "value": 7.3,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 7.3,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 7.3,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7.1,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 7,
           "date": "1994年",
           "_date_raw": "1994/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 7,
-          "date": "1989年",
-          "_date_raw": "1989/01/01"
         }
       ]
     },
@@ -2083,38 +2083,38 @@
         {
           "rank": 5,
           "value": 7.2,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 6,
+          "value": 7.2,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7.1,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.9,
           "date": "2019年",
           "_date_raw": "2019/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.8,
-          "date": "1989年",
-          "_date_raw": "1989/01/01"
         }
       ]
     },
@@ -2148,39 +2148,39 @@
         },
         {
           "rank": 5,
+          "value": 7.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 6,
           "value": 7.5,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 7.4,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 7.4,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 7.4,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 7.1,
           "date": "2019年",
           "_date_raw": "2019/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 7.1,
-          "date": "2010年",
-          "_date_raw": "2010/01/01"
         }
       ]
     },
@@ -2209,44 +2209,44 @@
         {
           "rank": 4,
           "value": 6.6,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 6.6,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.6,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.5,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.3,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.2,
           "date": "2019年",
           "_date_raw": "2019/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6,
-          "date": "2018年",
-          "_date_raw": "2018/01/01"
         }
       ]
     },
@@ -2286,33 +2286,33 @@
         },
         {
           "rank": 6,
+          "value": 6.5,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 7,
           "value": 6.4,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.3,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.3,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.3,
           "date": "1989年",
           "_date_raw": "1989/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.2,
-          "date": "2010年",
-          "_date_raw": "2010/01/01"
         }
       ]
     },
@@ -2340,45 +2340,45 @@
         },
         {
           "rank": 4,
+          "value": 6.7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 6.6,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.4,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.4,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.1,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.1,
           "date": "1994年",
           "_date_raw": "1994/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.1,
           "date": "1989年",
           "_date_raw": "1989/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -2407,44 +2407,44 @@
         {
           "rank": 4,
           "value": 6.9,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
+          "value": 6.9,
           "date": "2010年",
           "_date_raw": "2010/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.8,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.8,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.6,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.6,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.5,
           "date": "2015年",
           "_date_raw": "2015/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.4,
-          "date": "2019年",
-          "_date_raw": "2019/01/01"
         }
       ]
     },
@@ -2491,26 +2491,26 @@
         {
           "rank": 7,
           "value": 6.8,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 8,
+          "value": 6.8,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.6,
           "date": "2019年",
           "_date_raw": "2019/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.5,
           "date": "1990年",
           "_date_raw": "1990/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.4,
-          "date": "2010年",
-          "_date_raw": "2010/01/01"
         }
       ]
     },
@@ -2538,45 +2538,45 @@
         },
         {
           "rank": 4,
+          "value": 7,
+          "date": "2026年",
+          "_date_raw": "2026/01/01"
+        },
+        {
+          "rank": 5,
           "value": 6.8,
           "date": "2022年",
           "_date_raw": "2022/01/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6.7,
           "date": "2021年",
           "_date_raw": "2021/01/01"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6.6,
           "date": "2015年",
           "_date_raw": "2015/01/01"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 6.6,
           "date": "1990年",
           "_date_raw": "1990/01/01"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 6.5,
           "date": "2020年",
           "_date_raw": "2020/01/01"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 6.4,
           "date": "2010年",
           "_date_raw": "2010/01/01"
-        },
-        {
-          "rank": 10,
-          "value": 6.3,
-          "date": "1989年",
-          "_date_raw": "1989/01/01"
         }
       ]
     },

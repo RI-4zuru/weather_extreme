@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:40.809868+09:00",
-  "observedLatestAt": "2026-12-31T20:00:00+09:00",
+  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
+  "observedLatestAt": "2027-01-01T06:40:00+09:00",
   "prefecture": "石川県",
   "region": "北陸",
   "element": "monthMax48hSnow",
@@ -74,7 +74,7 @@
     },
     {
       "stationName": "輪島",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2011年1月16日（平成23年）",
       "ranks": [
         {
           "rank": 1,
@@ -206,7 +206,7 @@
     },
     {
       "stationName": "金沢",
-      "startDate": "2026年12月（令和8年）",
+      "startDate": "2023年12月23日（令和5年）",
       "ranks": [
         {
           "rank": 1,
