@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T06:50:13.997638+09:00",
-  "observedLatestAt": "2027-01-01T06:40:00+09:00",
+  "updatedAt": "2027-01-01T20:27:01.596591+09:00",
+  "observedLatestAt": "2027-01-01T20:10:00+09:00",
   "prefecture": "岩手県",
   "region": "東北",
   "element": "monthSunshineLow",
@@ -618,12 +618,18 @@
         },
         {
           "rank": 4,
+          "value": 74.1,
+          "date": "2026年12月（令和8年）",
+          "_date_raw": "2026/12/01"
+        },
+        {
+          "rank": 5,
           "value": 79.3,
           "date": "2021年12月（令和3年）",
           "_date_raw": "2021/12/01"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 81.6,
           "date": "2024年12月（令和6年）",
           "_date_raw": "2024/12/01"
