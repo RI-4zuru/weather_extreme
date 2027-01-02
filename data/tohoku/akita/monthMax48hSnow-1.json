@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:27:01.596591+09:00",
-  "observedLatestAt": "2027-01-01T20:10:00+09:00",
+  "updatedAt": "2027-01-02T07:10:18.958110+09:00",
+  "observedLatestAt": "2027-01-02T07:00:00+09:00",
   "prefecture": "秋田県",
   "region": "東北",
   "element": "monthMax48hSnow",
@@ -404,7 +404,7 @@
     },
     {
       "stationName": "雄和",
-      "startDate": "2020年1月22日（令和2年）",
+      "startDate": "2027年1月1日（令和9年）",
       "ranks": [
         {
           "rank": 1,
@@ -453,6 +453,12 @@
           "value": 17,
           "date": "2020年1月22日（令和2年）",
           "_date_raw": "2020/01/22"
+        },
+        {
+          "rank": 9,
+          "value": 4,
+          "date": "2027年1月1日（令和9年）",
+          "_date_raw": "2027/01/01"
         }
       ]
     },

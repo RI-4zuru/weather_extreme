@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:27:01.596591+09:00",
-  "observedLatestAt": "2027-01-01T20:10:00+09:00",
+  "updatedAt": "2027-01-02T07:10:18.958110+09:00",
+  "observedLatestAt": "2027-01-02T07:00:00+09:00",
   "prefecture": "石川県",
   "region": "北陸",
   "element": "monthMax6hPrecip",
@@ -1050,6 +1050,12 @@
         },
         {
           "rank": 9,
+          "value": 8.5,
+          "date": "2027年1月1日（令和9年）",
+          "_date_raw": "2027/01/01"
+        },
+        {
+          "rank": 10,
           "value": 8,
           "date": "2023年1月23日（令和5年）",
           "_date_raw": "2023/01/23"

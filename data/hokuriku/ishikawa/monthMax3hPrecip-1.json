@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:27:01.596591+09:00",
-  "observedLatestAt": "2027-01-01T20:10:00+09:00",
+  "updatedAt": "2027-01-02T07:10:18.958110+09:00",
+  "observedLatestAt": "2027-01-02T07:00:00+09:00",
   "prefecture": "石川県",
   "region": "北陸",
   "element": "monthMax3hPrecip",
@@ -998,7 +998,7 @@
     },
     {
       "stationName": "舳倉島",
-      "startDate": "2022年1月11日（令和4年）",
+      "startDate": "2027年1月1日（令和9年）",
       "ranks": [
         {
           "rank": 1,
@@ -1056,9 +1056,9 @@
         },
         {
           "rank": 10,
-          "value": 5,
-          "date": "2022年1月11日（令和4年）",
-          "_date_raw": "2022/01/11"
+          "value": 6,
+          "date": "2027年1月1日（令和9年）",
+          "_date_raw": "2027/01/01"
         }
       ]
     }

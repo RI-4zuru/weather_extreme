@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:27:01.596591+09:00",
-  "observedLatestAt": "2027-01-01T20:10:00+09:00",
+  "updatedAt": "2027-01-02T07:10:18.958110+09:00",
+  "observedLatestAt": "2027-01-02T07:00:00+09:00",
   "prefecture": "宮城県",
   "region": "東北",
   "element": "monthMax6hSnow",
@@ -140,7 +140,7 @@
     },
     {
       "stationName": "古川",
-      "startDate": "2025年1月9日（令和7年）",
+      "startDate": "1997年1月3日（平成9年）",
       "ranks": [
         {
           "rank": 1,
@@ -195,12 +195,6 @@
           "value": 15,
           "date": "1997年1月3日（平成9年）",
           "_date_raw": "1997/01/03"
-        },
-        {
-          "rank": 10,
-          "value": 13,
-          "date": "2025年1月9日（令和7年）",
-          "_date_raw": "2025/01/09"
         }
       ]
     },

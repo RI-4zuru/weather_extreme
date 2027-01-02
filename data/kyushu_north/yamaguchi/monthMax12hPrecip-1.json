@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:27:01.596591+09:00",
-  "observedLatestAt": "2027-01-01T20:10:00+09:00",
+  "updatedAt": "2027-01-02T07:10:18.958110+09:00",
+  "observedLatestAt": "2027-01-02T07:00:00+09:00",
   "prefecture": "山口県",
   "region": "九州北部",
   "element": "monthMax12hPrecip",
@@ -206,7 +206,7 @@
     },
     {
       "stationName": "篠生",
-      "startDate": "2026年1月2日（令和8年）",
+      "startDate": "2027年1月1日（令和9年）",
       "ranks": [
         {
           "rank": 1,
@@ -237,6 +237,12 @@
           "value": 10,
           "date": "2026年1月2日（令和8年）",
           "_date_raw": "2026/01/02"
+        },
+        {
+          "rank": 6,
+          "value": 8,
+          "date": "2027年1月1日（令和9年）",
+          "_date_raw": "2027/01/01"
         }
       ]
     },

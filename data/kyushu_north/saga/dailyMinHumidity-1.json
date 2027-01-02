@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:27:01.596591+09:00",
-  "observedLatestAt": "2027-01-01T20:10:00+09:00",
+  "updatedAt": "2027-01-02T07:10:18.958110+09:00",
+  "observedLatestAt": "2027-01-02T07:00:00+09:00",
   "prefecture": "佐賀県",
   "region": "九州北部",
   "element": "dailyMinHumidity",
@@ -67,8 +67,8 @@
         {
           "rank": 10,
           "value": 26,
-          "date": "2026年1月22日（令和8年）",
-          "_date_raw": "2026/01/22"
+          "date": "2027年1月1日（令和9年）",
+          "_date_raw": "2027/01/01"
         }
       ]
     },
